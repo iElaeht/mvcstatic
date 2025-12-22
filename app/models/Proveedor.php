@@ -91,7 +91,7 @@ class Proveedor extends Conexion
       return -1;
     }
   }
-  public function eliminar($id)
+  public function eliminar($id): int
   {
     try {
       $sql = "DELETE FROM proveedor WHERE id= ?";
